@@ -1,0 +1,12 @@
+/* Upload material page styles. Layout and controls are scoped to this page. */
+.upload-form-container { max-width: 760px; padding: 34px 38px; }
+.upload-form-container .form-page-heading { margin-bottom: 24px; }
+.upload-form-container h1 { margin: 4px 0 8px; }
+.upload-form-container .form-page-heading p { color: #64748b; margin: 0; }
+.upload-form-container .standard-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+.upload-form-container .standard-form label { margin: 4px 0 0; font-size: 14px; font-weight: 650; color: #1e293b; }
+.upload-form-container .standard-form input,
+.upload-form-container .standard-form select { width: 100%; min-width: 0; min-height: 44px; padding: 10px 12px; margin: 0 0 8px; box-sizing: border-box; }
+.upload-form-container .standard-form input[type="file"] { padding: 9px; background: #f8fafc; }
+.upload-form-container .standard-form button { grid-column: 1 / -1; justify-self: start; min-width: 190px; padding: 12px 20px; margin-top: 8px; }
+@media (max-width: 650px) { .upload-form-container { padding: 24px 20px; } .upload-form-container .standard-form { grid-template-columns: 1fr; } .upload-form-container .standard-form button { grid-column: auto; width: 100%; } }

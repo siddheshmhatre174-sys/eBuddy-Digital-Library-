@@ -1,0 +1,11 @@
+/* Feedback page styles. Keep body and global layout controlled by site-theme.css. */
+.feedback-container { max-width: 720px; padding: 34px 38px; }
+.feedback-container h1 { margin: 0 0 8px; }
+.feedback-container > p { color: #64748b; }
+.feedback-container .standard-form { display: flex; flex-direction: column; gap: 9px; text-align: left; }
+.feedback-container .standard-form label { margin: 5px 0 0; color: #1e293b; font-size: 14px; font-weight: 650; }
+.feedback-container .standard-form input,
+.feedback-container .standard-form textarea { width: 100%; box-sizing: border-box; padding: 12px 14px; margin: 0 0 8px; }
+.feedback-container .standard-form textarea { min-height: 150px; resize: vertical; }
+.feedback-container .standard-form button { align-self: flex-start; min-width: 180px; padding: 12px 20px; }
+@media (max-width: 600px) { .feedback-container { padding: 24px 20px; } .feedback-container .standard-form button { width: 100%; } }
