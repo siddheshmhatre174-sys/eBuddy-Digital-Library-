@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="eBuddy icon">
+  <path d="M4 16.5 24 6l20 10.5L24 27 4 16.5Z" fill="#60A5FA"/>
+  <path d="M11 21v10.2c7.5 6.8 18.5 6.8 26 0V21L24 29 11 21Z" fill="#FFFFFF"/>
+  <path d="M42 18v12" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="42" cy="32.5" r="2" fill="#FBBF24"/>
+</svg>
