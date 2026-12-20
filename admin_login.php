@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/includes/auth.php'; ebuddy_redirect('logins.php'); ?>
