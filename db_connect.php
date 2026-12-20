@@ -1,9 +1,9 @@
 <?php
-$host = 'sql307.infinityfree.com';
-$db = 'if0_43305495_elibrary';
-$user = 'if0_43305495';
-$pass = 'GECQMKBcJ4';
-$port = '3306'; // Use port 3307 as requested
+$host = 'localhost';
+$db = 'your_database_name';
+$user = 'user_name';
+$pass = 'your_database_password';
+$port = '3306'; // Use port 
 
 $conn = new mysqli($host, $user, $pass, $db, $port);
 
