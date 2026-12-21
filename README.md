@@ -1,38 +1,184 @@
-# eBuddy College E-Library
+# eBuddy – College E-Library Management System
 
-## Requirements
-- PHP 8.0+ with mysqli and fileinfo extensions
-- MySQL 8.0+ or compatible MariaDB
-- Apache (XAMPP is supported)
+eBuddy is a web-based College E-Library Management System developed to provide students with easy access to academic resources and digital learning materials. The platform allows students to explore study materials, previous year question papers, PDF resources, and online educational courses through a centralized interface.
 
-## Setup
-1. Copy the `cl` folder into your XAMPP `htdocs` directory.
-2. Start Apache and MySQL.
-3. Import `database/schema.sql` into MySQL (phpMyAdmin or MySQL CLI).
-4. Check `db_connect.php` and adjust DB_HOST, DB_NAME, DB_USER, DB_PASS and DB_PORT if required.
-5. Open `http://localhost/cl/home.php`.
+The system includes separate dashboards for students and administrators, making it easier to access learning resources and manage academic content.
 
-## Default administrator
-- Email: `admin@example.com`
-- Password: `admin`
+## Features
 
-The default password is intentionally provided to match the project requirement. Change it before deploying the site publicly. The database stores a password hash, not plaintext.
+### Student Module
+- Student registration and login.
+- Dedicated student dashboard.
+- Browse and access academic study materials.
+- Filter study materials by department, class, and material type.
+- Access previous year question papers and PDF resources.
+- Explore department-wise online courses.
+- Watch educational videos through YouTube integration.
+- View and update profile information.
+- Submit feedback to the administrator.
 
-## Authentication and navigation
-- The Login / Sign Up page has no role-selection screen.
-- Admin credentials authenticate against the `admin` table and open `admin_dashboard.php`.
-- Student credentials authenticate against `students` and open `student_dashboard.php`.
-- Student sign-up creates a student record, signs the student in and opens the student dashboard.
-- Shared navigation changes based on the authenticated session role.
-- Admin-only and student-only pages enforce server-side role checks.
+### Admin Module
+- Dedicated administrator dashboard.
+- Manage student accounts.
+- Add, view, edit, and delete student records.
+- Upload and manage PDF study materials.
+- Organize academic resources by department and category.
+- Manage educational course resources.
+- View and manage student feedback.
+- Monitor available learning resources.
 
-## Database
-The canonical schema is `database/schema.sql`. It defines `students`, `admin`, `materials`, `courses` and `feedback` once each, with consistent column definitions and indexes. For a new installation, import `database/schema.sql`. If you already have the earlier `cld` database, back it up first and run `database/migrate_legacy.sql` to add the missing columns and reconcile the old feedback fields. Do not drop the existing database unless you have exported a backup.
+## Technology Stack
 
-## File organization
-- `css/`: stylesheets
-- `js/`: browser scripts
-- `includes/`: shared authentication, navigation and footer
-- `assets/`: brand assets
-- `database/`: canonical SQL schema
-- `uploads/`: uploaded PDF materials
+| Technology | Purpose |
+|---|---|
+| PHP | Backend development |
+| MySQL | Database management |
+| HTML5 | Webpage structure |
+| CSS3 | Styling and responsive layout |
+| JavaScript | Client-side functionality |
+| Bootstrap | User interface components |
+| YouTube Embed | Online educational video integration |
+| XAMPP | Local development environment |
+
+## Project Structure
+
+```text
+eBuddy/
+│
+├── admin/                 # Admin-related pages and functionality
+├── student/               # Student-related pages and functionality
+├── css/                   # Stylesheets
+├── js/                    # JavaScript files
+├── images/                # Image assets
+├── uploads/               # Uploaded study materials
+├── database/              # Database files (if included)
+├── index.php              # Main entry point
+├── login.php              # Login functionality
+├── register.php           # Student registration
+└── README.md              # Project documentation
+```
+
+*Note: The structure above is a representative overview. Actual directory and filenames may differ.*
+
+## Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Install Required Software
+
+Install the following:
+
+- [XAMPP](https://www.apachefriends.org/)
+- Web browser (Chrome, Firefox, Edge, etc.)
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/ebuddy.git
+```
+
+### 3. Move the Project
+
+Copy the project folder into the XAMPP `htdocs` directory.
+
+Example:
+
+```text
+C:\xampp\htdocs\eBuddy
+```
+
+### 4. Start XAMPP Services
+
+Open the XAMPP Control Panel and start:
+
+- Apache
+- MySQL
+
+### 5. Create the Database
+
+1. Open phpMyAdmin in your browser.
+2. Create a new MySQL database.
+3. Import the project's provided SQL database file, if included.
+4. Update the database connection settings in the project's PHP configuration file.
+
+### 6. Configure Database Connection
+
+Update the database credentials according to your local MySQL configuration.
+
+Example:
+
+```php
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "your_database_name";
+
+$conn = mysqli_connect($host, $user, $password, $database);
+```
+
+### 7. Run the Project
+
+Open your browser and visit:
+
+```text
+http://localhost/eBuddy/
+```
+
+The application should now be accessible locally.
+
+## User Roles
+
+| Role | Responsibilities |
+|---|---|
+| Student | Access study materials, explore courses, manage profile, and submit feedback |
+| Administrator | Manage students, academic resources, courses, and feedback |
+
+## Project Objectives
+
+- Provide a centralized platform for college academic resources.
+- Make study materials easily accessible to students.
+- Reduce dependency on physical copies of learning materials.
+- Support digital learning through online educational courses.
+- Simplify the management of student records and academic resources.
+- Improve communication between students and administrators through feedback.
+
+## Future Enhancements
+
+- Password reset through email verification.
+- Advanced search and filtering functionality.
+- Improved role-based access control.
+- Enhanced file upload validation and security.
+- Student notifications for newly uploaded materials.
+- Improved mobile responsiveness.
+- Online assignment and submission management.
+- Student activity tracking and reporting.
+
+## Security Considerations
+
+- Use secure password hashing.
+- Validate and sanitize user inputs.
+- Implement CSRF protection for state-changing requests.
+- Restrict access to administrator functionality.
+- Validate uploaded file types and sizes.
+- Protect database credentials and configuration files.
+- Use prepared statements for database queries.
+
+## Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork this repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
+
+## License
+
+This project is available for educational and learning purposes. Add an appropriate open-source license if you intend to permit redistribution and reuse.
+
+## Author
+
+**Project:** eBuddy – College E-Library Management System
+
+Developed as a web-based academic resource management platform.
